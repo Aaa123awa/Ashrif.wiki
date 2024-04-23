@@ -1,1 +1,1 @@
-<img src="../Desktop/foto2.png" alt="Girl in a jacket" width="500" height="600">
+![](C:\Users\AALM7TBL\Desktop\foto2.png)
