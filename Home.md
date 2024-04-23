@@ -1,1 +1,1 @@
-<img src="C:\Users\AALM7TBL\Desktop\foto,ico" alt="Girl in a jacket" width="500" height="600">
+<img src="C:\Users\AALM7TBL\Desktop\foto1.ico" alt="Girl in a jacket" width="500" height="600">
